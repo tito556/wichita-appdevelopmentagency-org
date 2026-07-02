@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wichita.appdevelopmentagency.org/sitemap.xml
